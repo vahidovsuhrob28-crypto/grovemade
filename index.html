@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <script src="https://cdn.jsdelivr .net/npm/@tailwindcss/browser@4"></script>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Document</title> 
 </head>
 <body>
@@ -44,14 +44,44 @@
                 </div>
             </aside>
 
-            <main>
-                <h1>Featured Products</h1>
-                <p>See What’s Trending Right Now</p>
-                <p>. . . </p>
+            <main class="flex flex-col gap-5 my-[40px] items-center">
+                <div class="flex flex-col items-center">
+                  <h1 class="text-[33px]">Featured Products</h1>
+                <p class="text-[10px] text-[#A0A0A0]">See What's Trending Right Now</p>  
+                </div>
+                
+                <p class="text-5xl">. . . </p>
 
-                <div>
-                    <div class="flex flex-col items-center">
-                        <img src="./image copy 3.png" alt="">
+                <div class="flex justify-center gap-5 px-[30px]">
+                    <div class="flex flex-col items-start">
+                        <img class="w-[310px]" src="./image copy 3.png" alt="">
+                        <div>
+                            <h1>Walnut MagSafe Stand
+                            </h1>
+                            <h1>$120</h1>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-start">
+                        <img class="w-[310px]" src="./image copy 4.png" alt="">
+                        <div>
+                            <h1>Walnut MagSafe Stand
+                            </h1>
+                            <h1>$120</h1>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-start">
+                        <img class="w-[310px]" src="./image copy 5.png" alt="">
+                        <div>
+                            <h1>Walnut MagSafe Stand
+                            </h1>
+                            <h1>$120</h1>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col items-start">
+                        <img class="w-[310px]" src="./image copy 6.png" alt="">
                         <div>
                             <h1>Walnut MagSafe Stand
                             </h1>
@@ -60,6 +90,35 @@
                     </div>
                 </div>
             </main>
+
+            <div class="bg-[url('2.png')] text-white flex flex-col gap-5 justify-center items-center w-full h-[504px] bg-center bg-cover 9">
+                <h1 class="text-5xl">Home Office Inspiration</h1>
+                <p class="text-xs">Working from home can be a challenge—see some creative solutions to get it just right.</p>
+                <button>LEARN MORE</button>
+            </div>
+
+            <div class="flex flex-col my-[50px] gap-5 items-center justify-center ">
+                <h1 class="text-3xl">Made The Hard Way</h1>
+                <p class="text-xs text-center text-[#A0A0A0] w-[600px]">Our signature craftsmanship has been honed over a decade of manufacturing innovation here in Portland, Oregon. We combine the skills of our small in-house team with the collective strength of collaborators throughout the US to deliver quality products worth investing in.</p>
+                <img class="w-[800px]" src="./image copy 7.png" alt="">
+            </div>
+
+            <div class="flex flex-col items-center my-[40px] gap-7">
+                <h1 class="text-4xl">Make Work Meaningful</h1>
+                <p class="text-[#A0A0A0] text-xs">We're here because we believe that your work deserves the best. A team that loves working together is the magic that makes it all happen.</p>
+                <img src="./image copy 8.png" alt="">
+            </div>
+
+            <div class="flex flex-col items-center gap-5">
+                <h1 class="text-4xl">We Hope You'll Join Us</h1>
+                <p>READ MORE ABOUT OUR STORY</p>
+            </div>
+
+            <div class="bg-[#9AA8B1] text-white flex flex-col gap-5 items-center my-[40px] py-[100px]">
+                <img class="w-[40px]" src="./image copy 9.png" alt="">
+                <h1 class="text-4xl">Design Inspires</h1>
+                <p class="text-xs">Build your dream workspace, so you can get your best work done.</p>
+            </div>
         </header>
 </body>
 </html>  
